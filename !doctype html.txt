@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ✅ SEO & Social Meta Tags -->
+<title>Lightfilms Cooperate Media — 2026 Portfolio</title>
+<meta name="description" content="Lightfilms — Commercial photography, cinematic video production, and brand identity design for forward-thinking companies.">
+<meta name="keywords" content="photography, video production, brand design, commercial media, corporate video, brand identity">
+<meta name="author" content="Lightfilms Media">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lightfilms.media/">
+<meta property="og:title" content="Lightfilms Cooperate Media — Visual Stories, Frame by Frame">
+<meta property="og:description" content="Commercial photography, cinematic video production, and brand identity design.">
+<meta property="og:image" content="https://lightfilms.media/og-preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lightfilms Cooperate Media">
+<meta name="twitter:description" content="Visual stories, frame by frame.">
+<meta name="twitter:image" content="https://lightfilms.media/og-preview.jpg">
+
+<!-- ✅ Favicon (inline SVG) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23E8001C'/><text x='50' y='70' font-family='sans-serif' font-size='60' fill='white' text-anchor='middle'>L</text></svg>">
+
+<!-- Preconnect for performance -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+    --red:#E8001C;
+    --black:#060606;
+    --ink:#0e0e0e;
+    --mid:#181818;
+    --dim:#2a2a2a;
+    --gray:#666;
+    --muted:#999;
+    --edit-bg:rgba(232,0,28,0.08);
+    --edit-border:rgba(232,0,28,0.3);
+}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:#fff;font-family:'Outfit',sans-serif;font-weight:300;overflow-x:hidden}
+
+/* Edit Mode Styles */
+.edit-mode [contenteditable="true"]{
+    outline:2px dashed var(--edit-border);
+    background:var(--edit-bg);
+    cursor:text;
+    transition:all 0.2s;
+}
+.edit-mode [contenteditable="true"]:hover{
+    outline:2px solid var(--red);
+    background:rgba(232,0,28,0.12);
+}
+.edit-mode [contenteditable="true"]:focus{
+    outline:2px solid var(--red);
+    background:rgba(232,0,28,0.05);
+}
+.edit-toolbar{
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:1000;
+    display:flex;
+    gap:10px;
+    background:rgba(6,6,6,0.95);
+    backdrop-filter:blur(12px);
+    padding:12px 20px;
+    border-radius:8px;
+    border:1px solid var(--dim);
+    box-shadow:0 8px 32px rgba(0,0,0,0.5);
+    transform:translateY(-100px);
+    transition:transform 0.3s cubic-bezier(.25,.46,.45,.94);
+}
+.edit-toolbar.visible{transform:translateY(0)}
+.edit-btn{
+    background:transparent;
+    border:1px solid var(--dim);
+    color:#fff;
+    padding:8px 16px;
+    font-family:'Outfit',sans-serif;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    cursor:pointer;
+    border-radius:4px;
+    transition:all 0.2s;
+}
+.edit-btn:hover{border-color:var(--red);color:var(--red)}
+.edit-btn.active{background:var(--red);border-color:var(--red);color:#fff}
+.edit-btn.save{background:var(--red);border-color:var(--red)}
+.edit-btn.save:hover{background:#ff1a33}
+
+/* Image Upload Overlay */
+.img-upload-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(232,0,28,0.85);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0;
+    transition:opacity 0.3s;
+    pointer-events:none;
+    z-index:10;
+}
+.edit-mode .gi:hover .img-upload-overlay,
+.edit-mode .gfx-card:hover .img-upload-overlay,
+.edit-mode .a-photos .gi:hover .img-upload-overlay{
+    opacity:1;
+    pointer-events:all;
+}
+.upload-btn{
+    background:#fff;
+    color:var(--red);
+    border:none;
+    padding:10px 20px;
+    font-family:'Outfit',sans-serif;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    cursor:pointer;
+    border-radius:4px;
+    font-weight:500;
+}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 2.5rem;background:rgba(6,6,6,0.94);backdrop-filter:blur(12px);border-bottom:0.5px solid #1a1a1a}
+.nb{display:flex;flex-direction:column;gap:2px}
+.nb .n{font-weight:500;letter-spacing:5px;font-size:12px;color:var(--red)}
+.nb .s{font-size:8px;letter-spacing:3px;color:var(--gray);text-transform:uppercase}
+.nl{display:flex;gap:2rem}
+.nl a{font-size:10px;letter-spacing:2px;color:var(--gray);text-decoration:none;text-transform:uppercase;transition:color .2s}
+.nl a:hover{color:#fff}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 2.5rem 5rem;position:relative;overflow:hidden}
+.hbg{position:absolute;inset:0;background:#060606}
+.hgrid{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:2px;opacity:.28}
+.hgrid img{width:100%;height:100%;object-fit:cover;filter:grayscale(20%)}
+.hovl{position:absolute;inset:0;background:linear-gradient(to top,rgba(6,6,6,.98) 0%,rgba(6,6,6,.55) 45%,rgba(6,6,6,.15) 100%)}
+.hc{position:relative;z-index:2;max-width:820px}
+.hlabel{font-size:9px;letter-spacing:5px;color:var(--red);text-transform:uppercase;margin-bottom:1.5rem}
+.htitle{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,8vw,110px);font-weight:300;line-height:.95;margin-bottom:1.5rem;color:#fff}
+.htitle em{font-style:italic;color:var(--red)}
+.htag{font-size:14px;font-weight:300;color:#999;line-height:1.8;max-width:460px;margin-bottom:3rem}
+.hstats{display:flex;gap:3rem}
+.hs .num{font-size:30px;font-weight:500;color:#fff;font-family:'Cormorant Garamond',serif}
+.hs .lab{font-size:9px;letter-spacing:2px;color:var(--gray);text-transform:uppercase;margin-top:3px}
+
+.sec{padding:6rem 2.5rem}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:0.5px solid #1c1c1c;padding-bottom:1.5rem;margin-bottom:3.5rem;flex-wrap:wrap;gap:1rem}
+.sn{font-size:9px;letter-spacing:4px;color:var(--red);text-transform:uppercase;margin-bottom:6px}
+.st{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:300}
+.ss{font-size:11px;letter-spacing:1px;color:var(--gray);text-align:right;max-width:220px;line-height:1.7}
+.session-label{font-size:9px;letter-spacing:4px;color:var(--red);text-transform:uppercase;margin-bottom:1rem;margin-top:3rem}
+.session-label:first-child{margin-top:0}
+
+.g{display:grid;gap:4px;margin-bottom:4px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.g21{grid-template-columns:2fr 1fr}.g12{grid-template-columns:1fr 2fr}
+.g211{grid-template-columns:2fr 1fr 1fr}.g4{grid-template-columns:repeat(4,1fr)}
+.gi{overflow:hidden;position:relative;cursor:pointer}
+.gi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.25,.46,.45,.94),filter .4s;filter:brightness(.9)}
+.gi:hover img{transform:scale(1.04);filter:brightness(1)}
+.gi.h360{height:360px}.gi.h420{height:420px}.gi.h500{height:500px}.gi.h560{height:560px}
+.gi.h260{height:260px}.gi.h300{height:300px}.gi.h220{height:220px}.gi.h280{height:280px}
+.gi.h600{height:600px}.gi.h248{height:248px}
+.vcol{display:flex;flex-direction:column;gap:4px}
+.gi .cap{position:absolute;bottom:0;left:0;right:0;padding:.75rem 1rem;background:linear-gradient(transparent,rgba(0,0,0,.7));font-size:10px;letter-spacing:2px;color:#ccc;text-transform:uppercase;opacity:0;transition:opacity .3s}
+.gi:hover .cap{opacity:1}
+
+/* ── VIDEO SECTION ── */
+.vid-sec{background:#070707}
+.vid-hero{position:relative;border-radius:4px;overflow:hidden;margin-bottom:4px;background:#000}
+.vid-hero video{width:100%;display:block;max-height:640px;object-fit:cover}
+.vid-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.7) 0%,transparent 50%);pointer-events:none}
+.vid-meta{position:absolute;bottom:2rem;left:2rem;right:2rem;display:flex;justify-content:space-between;align-items:flex-end;pointer-events:none}
+.vid-meta-left .label{font-size:9px;letter-spacing:4px;color:var(--red);text-transform:uppercase;margin-bottom:6px}
+.vid-meta-left .title{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:#fff;line-height:1.1}
+.vid-meta-right{text-align:right}
+.vid-meta-right .tag{font-size:10px;letter-spacing:2px;color:#888;text-transform:uppercase}
+.vid-controls{display:flex;gap:10px;margin-top:4px}
+.vid-card{background:#0e0e0e;border:0.5px solid #1a1a1a;border-radius:4px;padding:1.5rem;flex:1}
+.vid-card .vc-num{font-size:9px;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:8px}
+.vid-card .vc-title{font-size:14px;font-weight:500;color:#fff;margin-bottom:6px}
+.vid-card .vc-desc{font-size:12px;color:#555;line-height:1.8}
+.vid-services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#151515;margin-top:4px}
+.vid-svc{background:#070707;padding:1.5rem;border-bottom:2px solid transparent;transition:border-color .3s}
+.vid-svc:hover{border-bottom-color:var(--red)}
+.vid-svc .vs-num{font-size:9px;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:.75rem}
+.vid-svc .vs-name{font-size:15px;font-weight:500;color:#fff;margin-bottom:.5rem;font-family:'Cormorant Garamond',serif}
+.vid-svc .vs-desc{font-size:12px;color:#555;line-height:1.8}
+.vid-svc .vs-price{font-size:13px;color:#333;margin-top:.75rem;letter-spacing:1px}
+.vid-cap-strip{background:#0a0a0a;border-left:3px solid var(--red);padding:1rem 1.5rem;margin-top:4px;display:flex;gap:3rem;flex-wrap:wrap}
+.vid-cap-strip .cap-item{font-size:11px;color:#444;letter-spacing:1px}
+.vid-cap-strip .cap-item span{color:var(--red);display:block;font-size:9px;letter-spacing:3px;text-transform:uppercase;margin-bottom:3px}
+
+.gfx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#1a1a1a}
+.gfx-card{background:#0a0a0a;padding:0;overflow:hidden;position:relative;height:320px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.gfx-card .mock{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:13px;color:#333;letter-spacing:2px;text-transform:uppercase;position:relative;overflow:hidden;flex-direction:column;padding:1.5rem;gap:.8rem}
+.gfx-badge{position:absolute;top:1rem;left:1rem;font-size:9px;letter-spacing:2px;color:var(--red);text-transform:uppercase;background:rgba(232,0,28,.1);border:0.5px solid var(--red);padding:4px 10px}
+.gfx-label{position:absolute;bottom:1rem;left:1rem;right:1rem}
+.gfx-label h4{font-size:13px;font-weight:500;color:#fff;margin-bottom:3px}
+.gfx-label p{font-size:11px;color:#555}
+.gfx-hover{position:absolute;inset:0;background:rgba(232,0,28,.06);opacity:0;transition:opacity .3s}
+.gfx-card:hover .gfx-hover{opacity:1}
+.mock-social{background:linear-gradient(135deg,#0a0a0a 0%,#1a0505 100%)}
+.ms-logo{width:40px;height:40px;background:var(--red);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff;letter-spacing:1px}
+.ms-head{font-size:16px;font-weight:500;color:#fff;letter-spacing:2px}
+.ms-tag{font-size:10px;color:#666;letter-spacing:1px;font-style:italic}
+.ms-bar{width:100%;height:1px;background:var(--red);opacity:.4}
+.ms-body{font-size:11px;color:#555;line-height:1.6;text-align:center}
+.mock-flyer{background:#0c0c0c}
+.mf-top{width:100%;height:80px;background:linear-gradient(90deg,#1a0000,#E8001C22);border-left:3px solid var(--red);padding:.75rem;display:flex;align-items:center}
+.mf-event{font-size:18px;font-weight:500;color:#fff;letter-spacing:1px;font-family:'Cormorant Garamond',serif;font-style:italic}
+.mf-date{font-size:9px;color:var(--red);letter-spacing:3px;text-transform:uppercase}
+.mf-details{font-size:10px;color:#555;line-height:1.8}
+.mf-img{width:100%;height:60px;background:#111;border:0.5px solid #222;display:flex;align-items:center;justify-content:center;font-size:9px;color:#333;letter-spacing:2px}
+.mock-brand{background:#0a0a0a;align-items:flex-start}
+.mb-name{font-size:28px;font-weight:500;letter-spacing:4px;color:var(--red);font-family:'Outfit',sans-serif}
+.mb-sub{font-size:8px;letter-spacing:4px;color:#444;text-transform:uppercase}
+.mb-line{width:100%;height:0.5px;background:#1a1a1a}
+.mb-pal{display:flex;gap:6px}
+.mb-swatch{width:32px;height:32px;border-radius:2px}
+.mb-type{font-size:22px;font-family:'Cormorant Garamond',serif;font-style:italic;color:#fff;font-weight:300}
+.mock-id{background:#0d0d0d;align-items:flex-start}
+.mid-stripe{width:100%;height:4px;background:var(--red)}
+.mid-logo{font-size:10px;letter-spacing:3px;color:var(--red);font-weight:500}
+.mid-name{font-size:20px;font-family:'Cormorant Garamond',serif;font-weight:300;color:#fff}
+.mid-role{font-size:9px;letter-spacing:2px;color:#666;text-transform:uppercase}
+.mid-dots{display:flex;gap:6px}
+.mid-dot{width:8px;height:8px;border-radius:50%;background:#1a1a1a;border:0.5px solid #333}
+.mid-dot.active{background:var(--red);border-color:var(--red)}
+.mid-bottom{width:100%;height:30px;background:var(--red);display:flex;align-items:center;padding:0 1rem}
+.mid-bottom span{font-size:8px;letter-spacing:3px;color:#fff;text-transform:uppercase}
+.mock-motion{background:#080808;align-items:flex-start}
+.mm-timeline{width:100%;height:6px;background:#1a1a1a;border-radius:3px;position:relative}
+.mm-progress{width:60%;height:100%;background:linear-gradient(90deg,var(--red),#ff4444);border-radius:3px}
+.mm-head{font-size:12px;letter-spacing:2px;color:#fff;font-weight:500}
+.mm-clips{display:flex;gap:4px;width:100%}
+.mm-clip{flex:1;height:36px;background:#111;border:0.5px solid #222;border-radius:1px}
+.mm-clip.active{border-color:var(--red);background:#1a0000}
+.mm-fps{font-size:9px;letter-spacing:2px;color:var(--gray);text-transform:uppercase}
+.mock-thumb{background:#080808;padding:0;flex-direction:column}
+.mt-img{width:100%;height:160px;background:linear-gradient(180deg,#1a1a1a,#080808);display:flex;align-items:center;justify-content:center;position:relative}
+.mt-bar{position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--red)}
+.mt-info{padding:1rem;width:100%}
+.mt-ch{font-size:9px;letter-spacing:2px;color:var(--red);text-transform:uppercase}
+.mt-title{font-size:13px;color:#fff;margin-top:4px;font-weight:400}
+
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#151515}
+.svc-card{background:#080808;padding:2.5rem 2rem;border-bottom:2px solid transparent;transition:border-color .3s}
+.svc-card:hover{border-bottom-color:var(--red)}
+.svc-num{font-size:9px;letter-spacing:3px;color:var(--red);margin-bottom:1.5rem;text-transform:uppercase}
+.svc-name{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:300;margin-bottom:1rem}
+.svc-desc{font-size:12px;color:var(--gray);line-height:1.9}
+
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+.a-accent{width:36px;height:1.5px;background:var(--red);margin-bottom:2rem}
+.a-text p{font-size:15px;line-height:1.9;color:#999;margin-bottom:1.5rem}
+.a-text strong{color:#fff;font-weight:400}
+.a-gear{margin-top:2rem;display:flex;flex-wrap:wrap;gap:8px}
+.a-pill{font-size:10px;padding:5px 14px;border-radius:1px;background:#111;border:0.5px solid #222;color:#777;letter-spacing:1px}
+.a-pill.hi{border-color:var(--red);color:var(--red)}
+.a-photos{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.a-photos .gi{height:230px}
+
+footer{background:#080808;border-top:0.5px solid #151515;padding:4rem 2.5rem;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:2rem}
+.fb .n{font-size:22px;font-weight:500;letter-spacing:4px;color:var(--red)}
+.fb .s{font-size:9px;letter-spacing:3px;color:var(--gray);margin-top:4px}
+.ftag{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#444;max-width:300px;line-height:1.7}
+.fcopy{font-size:9px;color:#222;margin-top:2rem;width:100%;letter-spacing:1px}
+.rl{height:0.5px;background:var(--red);margin:0 2.5rem;opacity:.3}
+
+/* Animations */
+@keyframes fadeInUp{
+    from{opacity:0;transform:translateY(30px)}
+    to{opacity:1;transform:translateY(0)}
+}
+.animate-in{animation:fadeInUp 0.8s ease-out forwards;opacity:0}
+.delay-1{animation-delay:0.1s}
+.delay-2{animation-delay:0.2s}
+.delay-3{animation-delay:0.3s}
+
+/* Toast Notification */
+.toast{
+    position:fixed;
+    bottom:30px;
+    left:50%;
+    transform:translateX(-50%) translateY(100px);
+    background:var(--red);
+    color:#fff;
+    padding:12px 24px;
+    border-radius:4px;
+    font-size:12px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    z-index:2000;
+    opacity:0;
+    transition:all 0.3s;
+}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+/* Modal for image upload */
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.9);
+    z-index:3000;
+    align-items:center;
+    justify-content:center;
+}
+.modal.active{display:flex}
+.modal-content{
+    background:var(--ink);
+    border:1px solid var(--dim);
+    border-radius:8px;
+    padding:2rem;
+    max-width:500px;
+    width:90%;
+}
+.modal-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:24px;
+    margin-bottom:1rem;
+}
+.modal-input{
+    width:100%;
+    background:var(--black);
+    border:1px solid var(--dim);
+    color:#fff;
+    padding:12px;
+    font-family:'Outfit',sans-serif;
+    margin-bottom:1rem;
+    border-radius:4px;
+}
+.modal-input:focus{outline:1px solid var(--red);border-color:var(--red)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end}
+.modal-btn{
+    padding:8px 20px;
+    border:1px solid var(--dim);
+    background:transparent;
+    color:#fff;
+    cursor:pointer;
+    border-radius:4px;
+    font-family:'Outfit',sans-serif;
+    font-size:11px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
+.modal-btn.primary{background:var(--red);border-color:var(--red)}
+
+@media(max-width:768px){
+    nav{padding:1rem 1.5rem}.nl{display:none}
+    .sec{padding:4rem 1.5rem}.hero{padding:0 1.5rem 4rem}
+    .g3,.g4{grid-template-columns:1fr 1fr}.g2,.g21,.g12,.g211{grid-template-columns:1fr}
+    .vid-services,.gfx-grid,.svc-grid{grid-template-columns:1fr}
+    .about-inner{grid-template-columns:1fr;gap:3rem}
+    .sh{flex-direction:column;align-items:flex-start}.ss{text-align:left}
+    .hstats{gap:1.5rem;flex-wrap:wrap}
+    .vid-controls{flex-direction:column}
+    .vid-meta-left .title{font-size:22px}
+    .edit-toolbar{left:10px;right:10px;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- Edit Toolbar -->
+<div class="edit-toolbar" id="editToolbar">
+    <button class="edit-btn" id="editToggle" onclick="toggleEditMode()">Edit Mode</button>
+    <button class="edit-btn save" id="saveBtn" onclick="saveContent()" style="display:none;">Save Changes</button>
+    <button class="edit-btn" id="resetBtn" onclick="resetContent()" style="display:none;">Reset</button>
+    <button class="edit-btn" id="exportBtn" onclick="exportHTML()" style="display:none;">Export HTML</button>
+</div>
+
+<nav>
+  <div class="nb">
+    <span class="n" contenteditable="false">LIGHTFILMS</span>
+    <span class="s" contenteditable="false">Cooperate Media</span>
+  </div>
+  <div class="nl">
+    <a href="#photography">Photography</a>
+    <a href="#video">Video</a>
+    <a href="#design">Design</a>
+    <a href="#about">Studio</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hbg"></div>
+  <div class="hgrid">
+    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&q=80" alt="Portfolio work" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&q=80" alt="Portfolio work" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1554048612-387768052bf7?w=800&q=80" alt="Portfolio work" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80" alt="Portfolio work" loading="lazy">
+  </div>
+  <div class="hovl"></div>
+  <div class="hc">
+    <div class="hlabel animate-in">2026 Portfolio</div>
+    <h1 class="htitle animate-in delay-1">Visual Stories,<br><em>Frame by Frame</em></h1>
+    <p class="htag animate-in delay-2" contenteditable="false">Commercial photography, cinematic video production, and brand identity design for forward-thinking companies.</p>
+    <div class="hstats animate-in delay-3">
+      <div class="hs"><div class="num">12+</div><div class="lab">Years Active</div></div>
+      <div class="hs"><div class="num">340</div><div class="lab">Projects Delivered</div></div>
+      <div class="hs"><div class="num">86</div><div class="lab">Brand Partners</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PHOTOGRAPHY -->
+<section class="sec" id="photography">
+  <div class="sh">
+    <div>
+      <div class="sn">Portfolio</div>
+      <h2 class="st" contenteditable="false">Photography</h2>
+    </div>
+    <div class="ss" contenteditable="false">Selected frames from commercial, editorial, and corporate sessions worldwide.</div>
+  </div>
+  
+  <div class="session-label" contenteditable="false">Corporate Sessions</div>
+  <div class="g g3">
+    <div class="gi h500" onclick="openImageModal(this)">
+      <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&q=80" alt="Corporate portrait" loading="lazy">
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+      <div class="cap" contenteditable="false">Executive Portrait — Berlin</div>
+    </div>
+    <div class="gi h500" onclick="openImageModal(this)">
+      <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&q=80" alt="Office environment" loading="lazy">
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+      <div class="cap" contenteditable="false">Office Environment — Tokyo</div>
+    </div>
+    <div class="gi h500" onclick="openImageModal(this)">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80" alt="Team collaboration" loading="lazy">
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+      <div class="cap" contenteditable="false">Team Session — London</div>
+    </div>
+  </div>
+
+  <div class="session-label" contenteditable="false">Product & Still Life</div>
+  <div class="g g21">
+    <div class="gi h420" onclick="openImageModal(this)">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80" alt="Product photography" loading="lazy">
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+      <div class="cap" contenteditable="false">Product Line — Tech Client</div>
+    </div>
+    <div class="vcol">
+      <div class="gi h208" onclick="openImageModal(this)">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80" alt="Detail shot" loading="lazy">
+        <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+        <div class="cap" contenteditable="false">Detail Study</div>
+      </div>
+      <div class="gi h208" onclick="openImageModal(this)">
+        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800&q=80" alt="Packaging" loading="lazy">
+        <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+        <div class="cap" contenteditable="false">Packaging</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="session-label" contenteditable="false">Editorial & Events</div>
+  <div class="g g12">
+    <div class="vcol">
+      <div class="gi h280" onclick="openImageModal(this)">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Wedding" loading="lazy">
+        <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+        <div class="cap" contenteditable="false">Editorial — Vogue</div>
+      </div>
+      <div class="gi h280" onclick="openImageModal(this)">
+        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80" alt="Event" loading="lazy">
+        <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+        <div class="cap" contenteditable="false">Event Coverage</div>
+      </div>
+    </div>
+    <div class="gi h560" onclick="openImageModal(this)">
+      <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=800&q=80" alt="Fashion" loading="lazy">
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+      <div class="cap" contenteditable="false">Fashion Week — Milan</div>
+    </div>
+  </div>
+</section>
+
+<div class="rl"></div>
+
+<!-- VIDEO -->
+<section class="sec vid-sec" id="video">
+  <div class="sh">
+    <div>
+      <div class="sn">Production</div>
+      <h2 class="st" contenteditable="false">Video & Motion</h2>
+    </div>
+    <div class="ss" contenteditable="false">Commercial films, brand documentaries, and motion graphics for digital campaigns.</div>
+  </div>
+
+  <div class="vid-hero">
+    <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1200&q=80">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-set-of-plateaus-702-large.mp4" type="video/mp4">
+      <!-- Fallback image if video fails to load -->
+      <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1200&q=80" alt="Video preview fallback" style="width:100%;height:100%;object-fit:cover">
+    </video>
+    <div class="vid-overlay"></div>
+    <div class="vid-meta">
+      <div class="vid-meta-left">
+        <div class="label" contenteditable="false">Featured Reel</div>
+        <div class="title" contenteditable="false">Horizon — Brand Film</div>
+      </div>
+      <div class="vid-meta-right">
+        <div class="tag" contenteditable="false">Director's Cut</div>
+        <div class="tag" contenteditable="false">4K / 2:35</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="vid-controls">
+    <div class="vid-card">
+      <div class="vc-num" contenteditable="false">01</div>
+      <div class="vc-title" contenteditable="false">Commercial Spots</div>
+      <div class="vc-desc" contenteditable="false">30–60 second brand films optimized for social media and broadcast placement.</div>
+    </div>
+    <div class="vid-card">
+      <div class="vc-num" contenteditable="false">02</div>
+      <div class="vc-title" contenteditable="false">Documentary</div>
+      <div class="vc-desc" contenteditable="false">Long-form storytelling for corporate heritage and founder narratives.</div>
+    </div>
+    <div class="vid-card">
+      <div class="vc-num" contenteditable="false">03</div>
+      <div class="vc-title" contenteditable="false">Motion Design</div>
+      <div class="vc-desc" contenteditable="false">Animated graphics, title sequences, and visual effects integration.</div>
+    </div>
+  </div>
+
+  <div class="vid-services">
+    <div class="vid-svc">
+      <div class="vs-num" contenteditable="false">Pre-Production</div>
+      <div class="vs-name" contenteditable="false">Concept & Script</div>
+      <div class="vs-desc" contenteditable="false">Creative direction, storyboarding, location scouting, and casting.</div>
+      <div class="vs-price" contenteditable="false">From $4,500</div>
+    </div>
+    <div class="vid-svc">
+      <div class="vs-num" contenteditable="false">Production</div>
+      <div class="vs-name" contenteditable="false">Filming & Crew</div>
+      <div class="vs-desc" contenteditable="false">Cinema cameras, lighting packages, sound recording, and directing.</div>
+      <div class="vs-price" contenteditable="false">From $8,000/day</div>
+    </div>
+    <div class="vid-svc">
+      <div class="vs-num" contenteditable="false">Post-Production</div>
+      <div class="vs-name" contenteditable="false">Edit & Grade</div>
+      <div class="vs-desc" contenteditable="false">Editing, color grading, sound design, and final delivery.</div>
+      <div class="vs-price" contenteditable="false">From $6,000</div>
+    </div>
+  </div>
+
+  <div class="vid-cap-strip">
+    <div class="cap-item"><span>Resolution</span>4K / 6K / 8K</div>
+    <div class="cap-item"><span>Codec</span>ProRes / RAW</div>
+    <div class="cap-item"><span>Color</span>DaVinci Resolve</div>
+    <div class="cap-item"><span>Audio</span>24-bit / 48kHz</div>
+    <div class="cap-item"><span>Delivery</span>All Formats</div>
+  </div>
+</section>
+
+<div class="rl"></div>
+
+<!-- DESIGN -->
+<section class="sec" id="design">
+  <div class="sh">
+    <div>
+      <div class="sn">Creative</div>
+      <h2 class="st" contenteditable="false">Design & Identity</h2>
+    </div>
+    <div class="ss" contenteditable="false">Brand systems, digital assets, and campaign visuals from concept to delivery.</div>
+  </div>
+
+  <div class="gfx-grid">
+    <div class="gfx-card mock-social" onclick="openImageModal(this)">
+      <div class="mock">
+        <div class="ms-logo">LF</div>
+        <div class="ms-head">Brand System</div>
+        <div class="ms-tag">Social Media Kit</div>
+        <div class="ms-bar"></div>
+        <div class="ms-body">Complete visual identity<br>for digital platforms</div>
+      </div>
+      <div class="gfx-badge" contenteditable="false">Identity</div>
+      <div class="gfx-label">
+        <h4 contenteditable="false">Social Media Kit</h4>
+        <p contenteditable="false">Templates, avatars, and story formats</p>
+      </div>
+      <div class="gfx-hover"></div>
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+    </div>
+    <div class="gfx-card mock-flyer" onclick="openImageModal(this)">
+      <div class="mock">
+        <div class="mf-top">
+          <div>
+            <div class="mf-event" contenteditable="false">Summer Collection</div>
+            <div class="mf-date" contenteditable="false">Launch Campaign</div>
+          </div>
+        </div>
+        <div class="mf-details" contenteditable="false">Art direction, photography, and print layout for seasonal product launch.</div>
+        <div class="mf-img">[ Campaign Visual ]</div>
+      </div>
+      <div class="gfx-badge" contenteditable="false">Print</div>
+      <div class="gfx-label">
+        <h4 contenteditable="false">Campaign Flyer</h4>
+        <p contenteditable="false">Seasonal launch collateral</p>
+      </div>
+      <div class="gfx-hover"></div>
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+    </div>
+    <div class="gfx-card mock-brand" onclick="openImageModal(this)">
+      <div class="mock">
+        <div class="mb-name" contenteditable="false">AURA</div>
+        <div class="mb-sub" contenteditable="false">Brand Guidelines</div>
+        <div class="mb-line"></div>
+        <div class="mb-pal">
+          <div class="mb-swatch" style="background:#E8001C"></div>
+          <div class="mb-swatch" style="background:#060606"></div>
+          <div class="mb-swatch" style="background:#fff"></div>
+          <div class="mb-swatch" style="background:#666"></div>
+        </div>
+        <div class="mb-type" contenteditable="false">Aa</div>
+      </div>
+      <div class="gfx-badge" contenteditable="false">Brand</div>
+      <div class="gfx-label">
+        <h4 contenteditable="false">Brand Guidelines</h4>
+        <p contenteditable="false">Color, type, and usage rules</p>
+      </div>
+      <div class="gfx-hover"></div>
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+    </div>
+    <div class="gfx-card mock-id" onclick="openImageModal(this)">
+      <div class="mock">
+        <div class="mid-stripe"></div>
+        <div class="mid-logo" contenteditable="false">LIGHTFILMS</div>
+        <div class="mid-name" contenteditable="false">Press Access</div>
+        <div class="mid-role" contenteditable="false">Media Credentials</div>
+        <div class="mid-dots">
+          <div class="mid-dot active"></div>
+          <div class="mid-dot"></div>
+          <div class="mid-dot"></div>
+        </div>
+        <div class="mid-bottom"><span contenteditable="false">Valid 2026</span></div>
+      </div>
+      <div class="gfx-badge" contenteditable="false">ID</div>
+      <div class="gfx-label">
+        <h4 contenteditable="false">Press Credentials</h4>
+        <p contenteditable="false">Event access design</p>
+      </div>
+      <div class="gfx-hover"></div>
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+    </div>
+    <div class="gfx-card mock-motion" onclick="openImageModal(this)">
+      <div class="mock">
+        <div class="mm-timeline"><div class="mm-progress"></div></div>
+        <div class="mm-head" contenteditable="false">Motion Reel 2026</div>
+        <div class="mm-clips">
+          <div class="mm-clip active"></div>
+          <div class="mm-clip"></div>
+          <div class="mm-clip"></div>
+          <div class="mm-clip"></div>
+        </div>
+        <div class="mm-fps" contenteditable="false">24fps / 4K</div>
+      </div>
+      <div class="gfx-badge" contenteditable="false">Motion</div>
+      <div class="gfx-label">
+        <h4 contenteditable="false">Showreel Graphics</h4>
+        <p contenteditable="false">Motion identity package</p>
+      </div>
+      <div class="gfx-hover"></div>
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+    </div>
+    <div class="gfx-card mock-thumb" onclick="openImageModal(this)">
+      <div class="mock">
+        <div class="mt-img">[ Thumbnail ]<div class="mt-bar"></div></div>
+        <div class="mt-info">
+          <div class="mt-ch" contenteditable="false">YouTube</div>
+          <div class="mt-title" contenteditable="false">Behind the Scenes</div>
+        </div>
+      </div>
+      <div class="gfx-badge" contenteditable="false">Digital</div>
+      <div class="gfx-label">
+        <h4 contenteditable="false">Thumbnail System</h4>
+        <p contenteditable="false">YouTube channel art</p>
+      </div>
+      <div class="gfx-hover"></div>
+      <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+    </div>
+  </div>
+</section>
+
+<div class="rl"></div>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="sh">
+    <div>
+      <div class="sn">Capabilities</div>
+      <h2 class="st" contenteditable="false">Services</h2>
+    </div>
+    <div class="ss" contenteditable="false">Full-spectrum visual production from single assets to integrated campaigns.</div>
+  </div>
+
+  <div class="svc-grid">
+    <div class="svc-card">
+      <div class="svc-num" contenteditable="false">01</div>
+      <div class="svc-name" contenteditable="false">Photography</div>
+      <div class="svc-desc" contenteditable="false">Corporate portraits, product stills, editorial coverage, and event documentation with consistent art direction.</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num" contenteditable="false">02</div>
+      <div class="svc-name" contenteditable="false">Video Production</div>
+      <div class="svc-desc" contenteditable="false">Commercial films, brand documentaries, interviews, and motion graphics for web and broadcast.</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num" contenteditable="false">03</div>
+      <div class="svc-name" contenteditable="false">Brand Design</div>
+      <div class="svc-desc" contenteditable="false">Visual identity systems, campaign collateral, digital assets, and brand guidelines.</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num" contenteditable="false">04</div>
+      <div class="svc-name" contenteditable="false">Post-Production</div>
+      <div class="svc-desc" contenteditable="false">Color grading, editing, sound design, retouching, and asset optimization for all platforms.</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num" contenteditable="false">05</div>
+      <div class="svc-name" contenteditable="false">Content Strategy</div>
+      <div class="svc-desc" contenteditable="false">Visual content planning, shoot scheduling, platform optimization, and campaign narratives.</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num" contenteditable="false">06</div>
+      <div class="svc-name" contenteditable="false">Creative Direction</div>
+      <div class="svc-desc" contenteditable="false">Concept development, mood boards, stylist coordination, and on-set direction.</div>
+    </div>
+  </div>
+</section>
+
+<div class="rl"></div>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="sh">
+    <div>
+      <div class="sn">Studio</div>
+      <h2 class="st" contenteditable="false">About Lightfilms</h2>
+    </div>
+    <div class="ss" contenteditable="false">Independent visual studio founded on the belief that every brand has a story worth seeing.</div>
+  </div>
+
+  <div class="about-inner">
+    <div class="a-text">
+      <div class="a-accent"></div>
+      <p contenteditable="false"><strong>Lightfilms is a full-service visual production studio</strong> working with brands, agencies, and cultural institutions to create photography, film, and design that resonates.</p>
+      <p contenteditable="false">Founded in 2014, the studio has grown from a single-camera operation to a team of directors, cinematographers, photographers, and designers working across Europe, Asia, and North America.</p>
+      <p contenteditable="false">We believe in the power of restraint — letting the subject breathe, the light speak, and the story unfold without unnecessary noise. Every project begins with listening.</p>
+      
+      <div class="a-gear">
+        <span class="a-pill hi" contenteditable="false">Sony Cinema Line</span>
+        <span class="a-pill" contenteditable="false">RED Komodo</span>
+        <span class="a-pill" contenteditable="false">Leica SL2</span>
+        <span class="a-pill" contenteditable="false">DaVinci Resolve</span>
+        <span class="a-pill" contenteditable="false">Adobe CC</span>
+        <span class="a-pill" contenteditable="false">Capture One</span>
+        <span class="a-pill hi" contenteditable="false">4K Delivery</span>
+        <span class="a-pill" contenteditable="false">Color Grading</span>
+      </div>
+    </div>
+    
+    <div class="a-photos">
+      <div class="gi" onclick="openImageModal(this)">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80" alt="Studio" loading="lazy">
+        <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+      </div>
+      <div class="gi" onclick="openImageModal(this)">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&q=80" alt="Equipment" loading="lazy">
+        <div class="img-upload-overlay"><button class="upload-btn">Change Image</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rl"></div>
+
+<!-- CONTACT -->
+<footer id="contact">
+  <div>
+    <div class="fb">
+      <div class="n" contenteditable="false">LIGHTFILMS</div>
+      <div class="s" contenteditable="false">Cooperate Media</div>
+    </div>
+    <div class="ftag" contenteditable="false">"We don't just capture images — we craft the visual language that defines brands."</div>
+    <div class="fcopy" contenteditable="false">© 2026 Lightfilms Media. All rights reserved.</div>
+  </div>
+  <div style="text-align:right">
+    <div style="font-size:11px;color:#444;letter-spacing:1px;line-height:2" contenteditable="false">
+      <a href="mailto:hello@lightfilms.media" style="color:#666;text-decoration:none">hello@lightfilms.media</a><br>
+      <a href="tel:+493012345678" style="color:#666;text-decoration:none">+49 30 1234 5678</a><br>
+      Berlin / Tokyo / New York
+    </div>
+  </div>
+</footer>
+
+<!-- Image Upload Modal -->
+<div class="modal" id="imageModal">
+  <div class="modal-content">
+    <div class="modal-title">Change Image</div>
+    <input type="text" class="modal-input" id="imageUrlInput" placeholder="Enter image URL (e.g., https://example.com/image.jpg)">
+    <div style="font-size:11px;color:#666;margin-bottom:1rem;">Or use a local file path</div>
+    <div class="modal-actions">
+      <button class="modal-btn" onclick="closeImageModal()">Cancel</button>
+      <button class="modal-btn primary" onclick="applyImageChange()">Apply</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast">Changes saved successfully</div>
+
+<script>
+// Edit Mode State
+let isEditMode = false;
+let currentImageTarget = null;
+let originalContent = {};
+
+// Initialize
+document.addEventListener('DOMContentLoaded', () => {
+    // Store original content for reset
+    document.querySelectorAll('[contenteditable]').forEach(el => {
+        originalContent[el] = el.innerHTML;
+    });
+    
+    // Show toolbar after delay
+    setTimeout(() => {
+        document.getElementById('editToolbar').classList.add('visible');
+    }, 1000);
+    
+    // Intersection Observer for animations
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animationPlayState = 'running';
+            }
+        });
+    });
+    
+    document.querySelectorAll('.animate-in').forEach(el => {
+        el.style.animationPlayState = 'paused';
+        observer.observe(el);
+    });
+});
+
+function toggleEditMode() {
+    isEditMode = !isEditMode;
+    document.body.classList.toggle('edit-mode', isEditMode);
+    
+    const btn = document.getElementById('editToggle');
+    const saveBtn = document.getElementById('saveBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const exportBtn = document.getElementById('exportBtn');
+    
+    if (isEditMode) {
+        btn.textContent = 'Done Editing';
+        btn.classList.add('active');
+        saveBtn.style.display = 'inline-block';
+        resetBtn.style.display = 'inline-block';
+        exportBtn.style.display = 'inline-block';
+        
+        // Enable contenteditable
+        document.querySelectorAll('[contenteditable="false"]').forEach(el => {
+            el.setAttribute('contenteditable', 'true');
+        });
+        
+        showToast('Edit mode enabled — click any text to edit');
+    } else {
+        btn.textContent = 'Edit Mode';
+        btn.classList.remove('active');
+        saveBtn.style.display = 'none';
+        resetBtn.style.display = 'none';
+        exportBtn.style.display = 'none';
+        
+        // Disable contenteditable
+        document.querySelectorAll('[contenteditable="true"]').forEach(el => {
+            el.setAttribute('contenteditable', 'false');
+        });
+    }
+}
+
+function saveContent() {
+    // Save to localStorage for browser persistence
+    const content = {};
+    document.querySelectorAll('[contenteditable="true"]').forEach((el, index) => {
+        content[index] = el.innerHTML;
+    });
+    localStorage.setItem('lightfilms_content', JSON.stringify(content));
+    showToast('Changes saved to browser storage');
+}
+
+function resetContent() {
+    if (confirm('Reset all changes to original content?')) {
+        location.reload();
+    }
+}
+
+function exportHTML() {
+    // Clone the document
+    const clone = document.documentElement.cloneNode(true);
+    
+    // Remove edit-related elements
+    clone.querySelectorAll('.edit-toolbar, .img-upload-overlay, .modal, .toast').forEach(el => el.remove());
+    clone.querySelectorAll('[contenteditable]').forEach(el => {
+        el.removeAttribute('contenteditable');
+        el.classList.remove('edit-mode');
+    });
+    clone.querySelectorAll('.edit-mode').forEach(el => el.classList.remove('edit-mode'));
+    
+    // Clean up styles - remove edit-mode specific CSS
+    const style = clone.querySelector('style');
+    if (style) {
+        let css = style.textContent;
+        // Remove edit-mode specific rules
+        css = css.replace(/\/\* Edit Mode Styles \*\/[\s\S]*?\/\* ── VIDEO SECTION ── \*\//, '/* ── VIDEO SECTION ── */');
+        css = css.replace(/\.edit-mode[^{]*\{[^}]*\}/g, '');
+        css = css.replace(/\.edit-toolbar[^{]*\{[^}]*\}/g, '');
+        css = css.replace(/\.img-upload-overlay[^{]*\{[^}]*\}/g, '');
+        css = css.replace(/\.modal[^{]*\{[^}]*\}/g, '');
+        css = css.replace(/\.toast[^{]*\{[^}]*\}/g, '');
+        style.textContent = css;
+    }
+    
+    const html = '<!DOCTYPE html>\n' + clone.outerHTML;
+    const blob = new Blob([html], {type: 'text/html'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'lightfilms-portfolio.html';
+    a.click();
+    URL.revokeObjectURL(url);
+    
+    showToast('HTML exported — check your downloads');
+}
+
+function openImageModal(element) {
+    if (!isEditMode) return;
+    currentImageTarget = element.querySelector('img');
+    const modal = document.getElementById('imageModal');
+    const input = document.getElementById('imageUrlInput');
+    input.value = currentImageTarget.src;
+    modal.classList.add('active');
+}
+
+function closeImageModal() {
+    document.getElementById('imageModal').classList.remove('active');
+    currentImageTarget = null;
+}
+
+function applyImageChange() {
+    if (currentImageTarget) {
+        const url = document.getElementById('imageUrlInput').value.trim();
+        if (url) {
+            currentImageTarget.src = url;
+            showToast('Image updated');
+        }
+    }
+    closeImageModal();
+}
+
+function showToast(message) {
+    const toast = document.getElementById('toast');
+    toast.textContent = message;
+    toast.classList.add('show');
+    setTimeout(() => {
+        toast.classList.remove('show');
+    }, 3000);
+}
+
+// Close modal on outside click
+document.getElementById('imageModal').addEventListener('click', (e) => {
+    if (e.target.id === 'imageModal') {
+        closeImageModal();
+    }
+});
+
+// Keyboard shortcuts
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        if (document.getElementById('imageModal').classList.contains('active')) {
+            closeImageModal();
+        }
+    }
+    if (e.ctrlKey && e.key === 'e') {
+        e.preventDefault();
+        toggleEditMode();
+    }
+    if (e.ctrlKey && e.key === 's' && isEditMode) {
+        e.preventDefault();
+        saveContent();
+    }
+});
+</script>
+
+</body>
+</html>
